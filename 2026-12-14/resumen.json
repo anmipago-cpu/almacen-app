@@ -1,0 +1,11 @@
+{
+  "fecha": "2026-12-14",
+  "timestamp": "2026-12-14T21:48:30.608211",
+  "tablas": {
+    "productos": 214,
+    "recepciones": "error 206",
+    "user_profiles": 7,
+    "alertas_gestion": 472,
+    "inventarios_fisicos": 0
+  }
+}
